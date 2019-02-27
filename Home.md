@@ -1,5 +1,7 @@
 Welcome to the detect-label-service wiki!
 
+testing on : label-finder.agoralogie.fr
+
 Call parameters :
 
 image URL
