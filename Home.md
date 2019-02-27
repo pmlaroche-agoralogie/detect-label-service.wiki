@@ -1,6 +1,6 @@
 Welcome to the detect-label-service wiki!
 
-testing on : label-finder.agoralogie.fr
+testing on : label-finder.agoralogie.fr/find.php?source=http://lesherbonautes.mnhn.fr/tiles/icedig/1124_B_10_0002884.jpg&confidence=77,4&key=klxqjhfsgf&fileout=0
 
 Call parameters :
 
