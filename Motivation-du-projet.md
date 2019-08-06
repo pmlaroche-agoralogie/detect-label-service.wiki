@@ -18,11 +18,11 @@ Ensuite, nous avons réalisé des tests sur un autre ensemble de test, du projet
 Actuellement, une API est programmée en PHP, qui prend des parametres comme indiqué dans ce wiki  https://github.com/pmlaroche-agoralogie/detect-label-service/wiki
 qui va chercher l'image passé en parametre, la stocke et la nomme sur le serveur, puis crée un fichier de commande qui est executé en shell, qui lance python3 avec comme parametre ce fichier image, ensuite php renvoie les resultats. 
 
-On peut executer demo avec l'url comme exmeple, et un indice de confiance de 65 pour voir ce qu'il se passe.
+On peut executer http://label-finder.agoralogie.fr/demo.php  avec l'url http://mediaphoto.mnhn.fr/media/1441381633726ttCwJlmrl5PE83H3 comme exemple, et un indice de confiance de 65 pour voir ce qu'il se passe.
 
 Le projet demandé : 
 faire ces étapes en un seul programme python3, et rajouter un peu de logique "métier".
 Précisement : 
-documenter l'installation depuis un serveur vierge (sous debian9 idealement) du minimum de paquet
+documenter l'installation depuis un serveur vierge (sous debian9 idealement) du minimum de paquets
 mettre en place un projet python3 qui sert l'API (directement ou via un module apache)
 le projet python3 doit avoir quelques parametres qui ne sont pas dans le php : lire un fichier donnant des correspondances API-key - > ip autorisée
