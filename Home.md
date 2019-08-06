@@ -10,7 +10,7 @@ example : http://lesherbonautes.mnhn.fr/tiles/icedig/1124_B_10_0002884.jpg
 
 confidence requested
 real number
-example, 77,4
+example :  77,4
 
 identification token 
 string ascii7 < 128 characters
