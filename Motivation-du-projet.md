@@ -26,6 +26,8 @@ qui va chercher l'image passé en parametre, la stocke et la nomme sur le serveu
 
 On peut executer http://label-finder.agoralogie.fr/demo.php  avec l'url http://mediaphoto.mnhn.fr/media/1441381633726ttCwJlmrl5PE83H3 comme exemple, et un indice de confiance de 65 pour voir ce qu'il se passe.
 
+On peut trouver des urls de tests avec de bonnes images d'herbier en cherchant depuis http://lesherbonautes.mnhn.fr/specimens?institute=MNHN
+
 Le projet demandé : 
 faire ces étapes en un seul programme python3, et rajouter un peu de logique "métier".
 Précisement : 
