@@ -3,7 +3,7 @@ http://mediaphoto.mnhn.fr/media/1441381633726ttCwJlmrl5PE83H3
 Le MNHN en publie plus de 10 millions.
 
 Pour certaines plantes, on désire ne pas rendre visible les données sur la localisation de la récolte, en particulier pour éviter que des "bio-pirates" aillent en cueillir / détruire . 
-Vu les nombres en jeux, un travail manuel n'est pas envisageable. La méthode préférée est de reperer les étiquettes et les "censurer" (exemple : http://label-finder.agoralogie.fr/exemple_censored_95f57cdf-8b81-4cef-b988-ecdb9faa8780.jpg ) 
+Vu les nombres en jeux, un travail manuel n'est pas envisageable. La méthode préférée est de reperer les étiquettes et les "censurer" (exemple : http://label-finder.agoralogie.fr/exemple_censored_95f57cdf-8b81-4cef-b988-ecdb9faa8780.jpg , une zone blanche est rajouté sur l'etiquette) 
 
 Pour cela, nous avons utiliser la méthode décrite dans http://penseeartificielle.fr/mobilenet-ssd-identifier-objets-camera-smartphone/
 en installant sur la machine http://label-finder.agoralogie.fr/ un python 3 et la version 1.5 de Tensorflow.
