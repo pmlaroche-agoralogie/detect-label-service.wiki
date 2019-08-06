@@ -14,3 +14,15 @@ Le programme de base entoure les zones identifiées, en notant le pourcentage de
 Chaque modele a des avantages et des inconvénients, des types d'étiquettes qu'il repere moins bien.
 
 Ensuite, nous avons réalisé des tests sur un autre ensemble de test, du projet ICEDIG, et observé que lancer les deux modèles en prenant les rectangles bien isolés par l'un ou l'autre était une procédure encre plus performante.
+
+Actuellement, une API est programmée en PHP, qui prend des parametres comme indiqué dans ce wiki  https://github.com/pmlaroche-agoralogie/detect-label-service/wiki
+qui va chercher l'image passé en parametre, la stocke et la nomme sur le serveur, puis crée un fichier de commande qui est executé en shell, qui lance python3 avec comme parametre ce fichier image, ensuite php renvoie les resultats. 
+
+On peut executer demo avec l'url comme exmeple, et un indice de confiance de 65 pour voir ce qu'il se passe.
+
+Le projet demandé : 
+faire ces étapes en un seul programme python3, et rajouter un peu de logique "métier".
+Précisement : 
+documenter l'installation depuis un serveur vierge (sous debian9 idealement) du minimum de paquet
+mettre en place un projet python3 qui sert l'API (directement ou via un module apache)
+le projet python3 doit avoir quelques parametres qui ne sont pas dans le php : lire un fichier donnant des correspondances API-key - > ip autorisée
