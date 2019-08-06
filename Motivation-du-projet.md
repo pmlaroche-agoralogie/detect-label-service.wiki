@@ -9,9 +9,15 @@ Pour cela, nous avons utiliser la méthode décrite dans http://penseeartificiel
 en installant sur la machine http://label-finder.agoralogie.fr/ un python 3 et la version 1.5 de Tensorflow.
 Puis, avec deux ensembles distincts d'images (un mix arbitraire de 1000 planches, et 1000 planches de plantes du genre "Plantago", nous avons isolé un groupe d'images pour l'apprentissage, puis construit un modèle de reseau de neurones SSD. 
 
-Le programme de base entoure les zones identifiées, en notant le pourcentage de certitude du modele, par exemple sur http://label-finder.agoralogie.fr/icedigmodel1/103_E00105239.jpg-detect-jpg il y a 4 rectangles, dont un à droite sur à 43%, et 3 à gauche, dont un grand qui englobe deux plus petits.
+Le programme de base entoure les zones identifiées, en notant le pourcentage de certitude du modele, par exemple sur http://label-finder.agoralogie.fr/icedigmodel1/103_E00105239.jpg-detect-jpg il y a 4 rectangles, dont un à droite sur à 43%, et 3 à gauche, dont un grand qui englobe deux plus petits. 
+
+On a réalisé ça en bricolant le programme donné dans la reference, pour donner ça : 
+https://github.com/pmlaroche-agoralogie/detect-label-service/blob/master/reco-michel.py
+qui exporte les liste de zones dans un fichier externe, pour qu'on puisse les retraiter par exemple en php , et extraire ceux qui nous interessent.
 
 Chaque modele a des avantages et des inconvénients, des types d'étiquettes qu'il repere moins bien.
+Les deux modeles sont dans le git : https://github.com/pmlaroche-agoralogie/detect-label-service , ils ont en commun un fichier decrivant les types d'objets que peuvent reconnaitre ces modeles. Nous sommes parti d'un modele reconnaissant 50 objets communs, et on a juste modifié l'apprentissage pour le type d'objet 1, qui est maintenant une etiquette ( voir  https://github.com/pmlaroche-agoralogie/detect-label-service/blob/master/modeles-mobile-ssd/mscoco_label_map.pbtxt ) . 
+
 
 Ensuite, nous avons réalisé des tests sur un autre ensemble de test, du projet ICEDIG, et observé que lancer les deux modèles en prenant les rectangles bien isolés par l'un ou l'autre était une procédure encre plus performante.
 
@@ -25,4 +31,4 @@ faire ces étapes en un seul programme python3, et rajouter un peu de logique "m
 Précisement : 
 documenter l'installation depuis un serveur vierge (sous debian9 idealement) du minimum de paquets
 mettre en place un projet python3 qui sert l'API (directement ou via un module apache)
-le projet python3 doit avoir quelques parametres qui ne sont pas dans le php : lire un fichier donnant des correspondances API-key - > ip autorisée
+le projet python3 doit avoir un parametre qui n'est pas dans le php : lire un fichier donnant des correspondances API-key - > ip autorisée   (on evite autant que possible les bases de données quand un petit fichier de configuration fait l'affaire)
