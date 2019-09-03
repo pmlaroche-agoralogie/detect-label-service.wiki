@@ -19,7 +19,7 @@ Chaque modele a des avantages et des inconvénients, des types d'étiquettes qu'
 Les deux modeles sont dans le git : https://github.com/pmlaroche-agoralogie/detect-label-service , ils ont en commun un fichier decrivant les types d'objets que peuvent reconnaitre ces modeles. Nous sommes parti d'un modele reconnaissant 50 objets communs, et on a juste modifié l'apprentissage pour le type d'objet 1, qui est maintenant une etiquette ( voir  https://github.com/pmlaroche-agoralogie/detect-label-service/blob/master/modeles-mobile-ssd/mscoco_label_map.pbtxt ) . 
 
 
-Ensuite, nous avons réalisé des tests sur un autre ensemble de test, du projet ICEDIG, et observé que lancer les deux modèles en prenant les rectangles bien isolés par l'un ou l'autre était une procédure encre plus performante.
+Ensuite, nous avons réalisé des tests sur un autre ensemble de test, du projet ICEDIG, et observé que lancer les deux modèles en prenant les rectangles bien isolés par l'un ou l'autre était une procédure encore plus performante.
 
 Actuellement, une API est programmée en PHP, qui prend des parametres comme indiqué dans ce wiki  https://github.com/pmlaroche-agoralogie/detect-label-service/wiki
 qui va chercher l'image passé en parametre, la stocke et la nomme sur le serveur, puis crée un fichier de commande qui est executé en shell, qui lance python3 avec comme parametre ce fichier image, ensuite php renvoie les resultats. 
